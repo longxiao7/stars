@@ -5,7 +5,7 @@
     "name": "dsh-purge",
     "full_name": "kingcharleslzy-ai/dsh-purge",
     "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-    "stargazers_count": 22807,
+    "stargazers_count": 23128,
     "language": "JavaScript"
   },
   {
@@ -14,7 +14,7 @@
     "name": "BBDownT",
     "full_name": "LOVAHE/BBDownT",
     "description": "一个命令行式哔哩哔哩下载器. Bilibili Downloader.  本项目接手自 BBDown，后续项目名称、命令和文档均以 BBDownT 为准。",
-    "stargazers_count": 180,
+    "stargazers_count": 181,
     "language": "C#"
   },
   {
@@ -23,7 +23,7 @@
     "name": "finallyshell",
     "full_name": "TooonyChen/finallyshell",
     "description": "类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and mygo UI",
-    "stargazers_count": 924,
+    "stargazers_count": 930,
     "language": "Go"
   },
   {
@@ -31,8 +31,8 @@
     "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
     "name": "nv-uefi-unlocker",
     "full_name": "physicsdolphin/nv-uefi-unlocker",
-    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 Series (16 series being tested).",
-    "stargazers_count": 3680,
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "stargazers_count": 4658,
     "language": "Rust"
   },
   {
@@ -59,7 +59,7 @@
     "name": "FlyDisk",
     "full_name": "youke1686/FlyDisk",
     "description": "Windows 上的开源硬盘加速器 · Open-source hard drive accelerator for Windows",
-    "stargazers_count": 377,
+    "stargazers_count": 378,
     "language": "C#"
   },
   {
@@ -77,7 +77,7 @@
     "name": "PiliPlus",
     "full_name": "bggRGjQaUbCoE/PiliPlus",
     "description": "PiliPlus",
-    "stargazers_count": 22881,
+    "stargazers_count": 22931,
     "language": "Dart"
   },
   {
@@ -86,7 +86,7 @@
     "name": "LiteMonitor",
     "full_name": "Diorser/LiteMonitor",
     "description": "一款轻量级、高度可定制的 Windows桌面和任务栏硬件性能监控工具，支持监测 CPU、GPU、内存、磁盘、网速、FPS 计数、插件扩展及内存清理。A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization.",
-    "stargazers_count": 7201,
+    "stargazers_count": 7202,
     "language": "C#"
   },
   {
@@ -95,7 +95,7 @@
     "name": "PhotoGIMP",
     "full_name": "Diolinux/PhotoGIMP",
     "description": "A Patch for GIMP 3+ for Photoshop Users",
-    "stargazers_count": 18646,
+    "stargazers_count": 18645,
     "language": "Python"
   },
   {
@@ -104,7 +104,7 @@
     "name": "rqlite",
     "full_name": "rqlite/rqlite",
     "description": "The lightweight, fault-tolerant database built on SQLite. Designed to keep your data highly available with minimal effort.",
-    "stargazers_count": 18044,
+    "stargazers_count": 18047,
     "language": "Go"
   },
   {
@@ -113,7 +113,7 @@
     "name": "awesome-zhuiju-free",
     "full_name": "laoma528/awesome-zhuiju-free",
     "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
-    "stargazers_count": 19605,
+    "stargazers_count": 19672,
     "language": "JavaScript"
   },
   {
@@ -140,7 +140,7 @@
     "name": "VPet",
     "full_name": "LorisYounger/VPet",
     "description": "虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序",
-    "stargazers_count": 7420,
+    "stargazers_count": 7431,
     "language": "C#"
   },
   {
@@ -149,7 +149,7 @@
     "name": "HackBrowserData",
     "full_name": "moonD4rk/HackBrowserData",
     "description": "Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.",
-    "stargazers_count": 15149,
+    "stargazers_count": 15152,
     "language": "Go"
   },
   {
@@ -158,7 +158,7 @@
     "name": "EdgeSavedPasswordsDumper",
     "full_name": "L1v1ng0ffTh3L4N/EdgeSavedPasswordsDumper",
     "description": "Proof of concept to show that Edge stores credentials in cleartext",
-    "stargazers_count": 546,
+    "stargazers_count": 544,
     "language": "C#"
   },
   {
@@ -167,7 +167,7 @@
     "name": "Codewhale",
     "full_name": "codewhale-hq/Codewhale",
     "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
-    "stargazers_count": 41319,
+    "stargazers_count": 41314,
     "language": "Rust"
   },
   {
@@ -185,7 +185,7 @@
     "name": "android-sms-gateway",
     "full_name": "capcom6/android-sms-gateway",
     "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
-    "stargazers_count": 6326,
+    "stargazers_count": 6327,
     "language": "Kotlin"
   },
   {
@@ -194,7 +194,7 @@
     "name": "OpCore-Simplify",
     "full_name": "lzhoang2801/OpCore-Simplify",
     "description": "A tool designed to simplify the creation of OpenCore EFI",
-    "stargazers_count": 7986,
+    "stargazers_count": 7995,
     "language": "Python"
   },
   {
@@ -221,7 +221,7 @@
     "name": "open-meteo",
     "full_name": "open-meteo/open-meteo",
     "description": "Free Weather Forecast API for non-commercial use",
-    "stargazers_count": 6899,
+    "stargazers_count": 6900,
     "language": "Swift"
   },
   {
@@ -239,7 +239,7 @@
     "name": "nginxpulse",
     "full_name": "likaia/nginxpulse",
     "description": "轻量级 Nginx 访问日志分析与可视化面板，提供实时统计、PV 过滤、IP 归属地与客户端解析。",
-    "stargazers_count": 2727,
+    "stargazers_count": 2726,
     "language": "Go"
   },
   {
@@ -248,7 +248,7 @@
     "name": "ActivityManager",
     "full_name": "sdex/ActivityManager",
     "description": "Launch any application activity",
-    "stargazers_count": 1470,
+    "stargazers_count": 1471,
     "language": "Kotlin"
   },
   {
@@ -266,7 +266,7 @@
     "name": "azerothcore-wotlk",
     "full_name": "azerothcore/azerothcore-wotlk",
     "description": "Complete Open Source and Modular solution for MMO",
-    "stargazers_count": 9270,
+    "stargazers_count": 9273,
     "language": "C++"
   },
   {
@@ -275,7 +275,7 @@
     "name": "sniffnet",
     "full_name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
-    "stargazers_count": 44336,
+    "stargazers_count": 44402,
     "language": "Rust"
   },
   {
@@ -284,7 +284,7 @@
     "name": "Win11Debloat",
     "full_name": "Raphire/Win11Debloat",
     "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
-    "stargazers_count": 67155,
+    "stargazers_count": 67413,
     "language": "PowerShell"
   },
   {
@@ -320,7 +320,7 @@
     "name": "traynard",
     "full_name": "tabris17/traynard",
     "description": "a Windows desktop utility for minimizing any application window to the system tray",
-    "stargazers_count": 490,
+    "stargazers_count": 491,
     "language": "Pascal"
   },
   {
@@ -329,7 +329,7 @@
     "name": "YuyanIme-android",
     "full_name": "gurecn/YuyanIme-android",
     "description": "语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法",
-    "stargazers_count": 3870,
+    "stargazers_count": 3871,
     "language": "Kotlin"
   },
   {
@@ -347,7 +347,7 @@
     "name": "ImageSearch",
     "full_name": "ldqk/ImageSearch",
     "description": "基于.NET10的本地硬盘千万级图库以图搜图案例Demo和相似图片查重和图片exif信息移除小工具分享，全面对标DuplicateCleaner",
-    "stargazers_count": 1417,
+    "stargazers_count": 1418,
     "language": "C#"
   },
   {
@@ -356,7 +356,7 @@
     "name": "edgetunnel",
     "full_name": "cmliu/edgetunnel",
     "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-    "stargazers_count": 51426,
+    "stargazers_count": 51457,
     "language": "JavaScript"
   },
   {
@@ -374,7 +374,7 @@
     "name": "FFmpegFreeUI",
     "full_name": "Lake1059/FFmpegFreeUI",
     "description": "3FUI 是 ffmpeg 在 Windows 上的轻度专业交互外壳，收录大量参数，界面美观，交互友好。此项目面向国内使用环境，让普通人也能够轻松压制视频和转换格式。3FUI 不需要用大量篇幅介绍它有多强，因为它已经做成了编码外壳需求里最高的山。",
-    "stargazers_count": 8668,
+    "stargazers_count": 8672,
     "language": "Visual Basic .NET"
   },
   {
@@ -383,7 +383,7 @@
     "name": "weekly",
     "full_name": "ruanyf/weekly",
     "description": "科技爱好者周刊，每周五发布",
-    "stargazers_count": 111662,
+    "stargazers_count": 111761,
     "language": null
   },
   {
@@ -392,7 +392,7 @@
     "name": "AutoJs6",
     "full_name": "SuperMonster003/AutoJs6",
     "description": "安卓平台 JavaScript 自动化工具 (Auto.js 二次开发项目), 已停止维护, 最终版本 6.8.1 (no longer maintained, final version 6.8.1)",
-    "stargazers_count": 6846,
+    "stargazers_count": 6851,
     "language": "Kotlin"
   },
   {
@@ -401,7 +401,7 @@
     "name": "GithubStarsManager",
     "full_name": "AmintaCCCP/GithubStarsManager",
     "description": "AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking",
-    "stargazers_count": 4117,
+    "stargazers_count": 4123,
     "language": "TypeScript"
   },
   {
@@ -410,7 +410,7 @@
     "name": "copyparty",
     "full_name": "9001/copyparty",
     "description": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
-    "stargazers_count": 47787,
+    "stargazers_count": 47805,
     "language": "Python"
   },
   {
@@ -419,7 +419,7 @@
     "name": "LiYing",
     "full_name": "aoguai/LiYing",
     "description": "LiYing is an automated photo processing program designed for automating the post-processing workflow of ID photos in general photo studios. | LiYing 是一套适用于自动化 完成一般照相馆后期证件照处理流程的照片自动处理的程序。",
-    "stargazers_count": 4269,
+    "stargazers_count": 4270,
     "language": "Python"
   },
   {
@@ -428,7 +428,7 @@
     "name": "pansou",
     "full_name": "fish2018/pansou",
     "description": "PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv",
-    "stargazers_count": 15742,
+    "stargazers_count": 15752,
     "language": "Go"
   },
   {
@@ -464,7 +464,7 @@
     "name": "websocket-devtools",
     "full_name": "law-chain-hot/websocket-devtools",
     "description": "Complete WebSocket Traffic Control with advanced proxy, simulation, and blocking capabilities",
-    "stargazers_count": 1204,
+    "stargazers_count": 1205,
     "language": "JavaScript"
   },
   {
@@ -491,7 +491,7 @@
     "name": "CF-Workers-docker.io",
     "full_name": "cmliu/CF-Workers-docker.io",
     "description": "这个项目是一个基于 Cloudflare Workers 的 Docker 镜像代理工具。它能够中转对 Docker 官方镜像仓库的请求，解决一些访问限制和加速访问的问题。",
-    "stargazers_count": 9140,
+    "stargazers_count": 9136,
     "language": "JavaScript"
   },
   {
@@ -509,7 +509,7 @@
     "name": "ExplorerPatcher",
     "full_name": "zetaloop/ExplorerPatcher",
     "description": "ExplorerPatcher Chinese L10n - 在 Windows 11 上恢复高效的工作环境",
-    "stargazers_count": 2007,
+    "stargazers_count": 2006,
     "language": "C"
   },
   {
@@ -518,7 +518,7 @@
     "name": "awesome-open-source-games",
     "full_name": "michelpereira/awesome-open-source-games",
     "description": "Collection of Games that have the source code available on GitHub",
-    "stargazers_count": 3519,
+    "stargazers_count": 3520,
     "language": null
   },
   {
@@ -545,17 +545,8 @@
     "name": "weekly",
     "full_name": "xuanli199/weekly",
     "description": "保存玄离199每周科技补全中提到的各种软件和项目",
-    "stargazers_count": 3924,
+    "stargazers_count": 3925,
     "language": "TypeScript"
-  },
-  {
-    "id": 884857209,
-    "html_url": "https://github.com/yanygm/Launcher_P3563",
-    "name": "Launcher_P3563",
-    "full_name": "yanygm/Launcher_P3563",
-    "description": "Launcher_V2",
-    "stargazers_count": 204,
-    "language": "C#"
   },
   {
     "id": 855186891,
@@ -563,7 +554,7 @@
     "name": "PakePlus",
     "full_name": "Sjj1024/PakePlus",
     "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
-    "stargazers_count": 16811,
+    "stargazers_count": 16817,
     "language": "HTML"
   },
   {
@@ -581,7 +572,7 @@
     "name": "PotPlayer_ChatGPT_Translate",
     "full_name": "Felix3322/PotPlayer_ChatGPT_Translate",
     "description": "[support ollama/other model]【兼容ollama和其他模型】将任何具有OpenAI API调用方法的模型集成到PotPlayer中。它使你在观看视频时能够实时翻译字幕，从而打破语言障碍，提升你的观看体验。 This real-time subtitle translation plugin integrates OpenAI's ChatGPT API (or any model with the same API calling method) into PotPlayer. It enables you to translate subtitles on-the-fly while watching videos. ",
-    "stargazers_count": 1101,
+    "stargazers_count": 1102,
     "language": "AngelScript"
   },
   {
@@ -626,7 +617,7 @@
     "name": "index-tts",
     "full_name": "index-tts/index-tts",
     "description": "An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System",
-    "stargazers_count": 25715,
+    "stargazers_count": 25735,
     "language": "Python"
   },
   {
@@ -644,7 +635,7 @@
     "name": "ArtPlayer",
     "full_name": "zhw2590582/ArtPlayer",
     "description": ":art: ArtPlayer.js is a modern and full featured HTML5 video player",
-    "stargazers_count": 4222,
+    "stargazers_count": 4224,
     "language": "JavaScript"
   },
   {
@@ -680,7 +671,7 @@
     "name": "OpenSpeedy",
     "full_name": "game1024/OpenSpeedy",
     "description": "🎮 An open-source game speed modifier.",
-    "stargazers_count": 21781,
+    "stargazers_count": 21796,
     "language": "TypeScript"
   },
   {
@@ -689,7 +680,7 @@
     "name": "EasyTier",
     "full_name": "EasyTier/EasyTier",
     "description": "A simple, decentralized mesh VPN with WireGuard support.",
-    "stargazers_count": 16077,
+    "stargazers_count": 16112,
     "language": "Rust"
   },
   {
@@ -698,7 +689,7 @@
     "name": "automa",
     "full_name": "AutomaApp/automa",
     "description": "A browser extension for automating your browser by connecting blocks",
-    "stargazers_count": 21747,
+    "stargazers_count": 21748,
     "language": "Vue"
   },
   {
@@ -716,7 +707,7 @@
     "name": "Hail",
     "full_name": "aistra0528/Hail",
     "description": "Disable / Hide / Suspend / Uninstall Android apps without root.",
-    "stargazers_count": 7970,
+    "stargazers_count": 7978,
     "language": "Kotlin"
   },
   {
@@ -725,7 +716,7 @@
     "name": "what-happens-when-zh_CN",
     "full_name": "skyline75489/what-happens-when-zh_CN",
     "description": "What-happens-when 的中文翻译，原仓库 https://github.com/alex/what-happens-when",
-    "stargazers_count": 8051,
+    "stargazers_count": 8050,
     "language": null
   },
   {
@@ -743,7 +734,7 @@
     "name": "DouyinLiveRecorder",
     "full_name": "ihmily/DouyinLiveRecorder",
     "description": "可循环值守和多人录制的直播录制软件，支持抖音、TikTok、Youtube、快手、虎牙、斗鱼、B站、小红书、pandatv、sooplive、flextv、popkontv、twitcasting、winktv、百度、微博、酷狗、17Live、Twitch、Acfun、CHZZK、shopee等40+平台直播录制",
-    "stargazers_count": 11424,
+    "stargazers_count": 11429,
     "language": "Python"
   },
   {
@@ -752,7 +743,7 @@
     "name": "media-source-extract",
     "full_name": "Momo707577045/media-source-extract",
     "description": "MediaSource 视频提取教程",
-    "stargazers_count": 1981,
+    "stargazers_count": 1982,
     "language": "HTML"
   },
   {
@@ -788,7 +779,7 @@
     "name": "ZeroOmega",
     "full_name": "zero-peak/ZeroOmega",
     "description": "Manage and switch between multiple proxies quickly & easily.",
-    "stargazers_count": 8247,
+    "stargazers_count": 8251,
     "language": "CoffeeScript"
   },
   {
@@ -797,7 +788,7 @@
     "name": "Cloudflare-vless-trojan",
     "full_name": "yonggekkk/Cloudflare-vless-trojan",
     "description": "CF-workers/pages代理脚本：支持Vless-ws(tls)、Trojan-ws(tls)；Socks5/http本地代理脚本：可选ECH-TLS、普通TLS、无TLS三种代理模式",
-    "stargazers_count": 16962,
+    "stargazers_count": 16964,
     "language": "JavaScript"
   },
   {
@@ -842,7 +833,7 @@
     "name": "Xray-core",
     "full_name": "XTLS/Xray-core",
     "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-    "stargazers_count": 43771,
+    "stargazers_count": 43788,
     "language": "Go"
   },
   {
@@ -851,7 +842,7 @@
     "name": "web-develop",
     "full_name": "SFLAQiu/web-develop",
     "description": ":seedling:《大话WEB开发》WEB开发相关经验总结分享",
-    "stargazers_count": 1243,
+    "stargazers_count": 1242,
     "language": null
   },
   {
@@ -860,7 +851,7 @@
     "name": "sherpa-onnx",
     "full_name": "k2-fsa/sherpa-onnx",
     "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
-    "stargazers_count": 16964,
+    "stargazers_count": 17008,
     "language": "C++"
   },
   {
@@ -887,7 +878,7 @@
     "name": "VideoSubtitleGenerator",
     "full_name": "buxuku/VideoSubtitleGenerator",
     "description": "批量为本地视频生成字幕文件，并可将字幕文件翻译成其它语言， 跨平台支持 window, mac 系统",
-    "stargazers_count": 883,
+    "stargazers_count": 882,
     "language": "JavaScript"
   },
   {
@@ -905,7 +896,7 @@
     "name": "LightMirrors",
     "full_name": "NoCLin/LightMirrors",
     "description": "LightMirrors is a lightweight mirror server with caching capabilities that currently supports DockerHub, K8S, PyPI, PyTorch, and NPM.",
-    "stargazers_count": 685,
+    "stargazers_count": 684,
     "language": "Python"
   },
   {
@@ -914,7 +905,7 @@
     "name": "chrome_plus",
     "full_name": "Bush2021/chrome_plus",
     "description": "A DLL hijack implements Chrome full portability as well as tab enhancements.",
-    "stargazers_count": 2321,
+    "stargazers_count": 2322,
     "language": "C++"
   },
   {
@@ -941,7 +932,7 @@
     "name": "tiny-rdm",
     "full_name": "tiny-craft/tiny-rdm",
     "description": "Tiny RDM (Tiny Redis Desktop Manager) - A modern, colorful, super lightweight Redis GUI client for Mac, Windows, and Linux. It also provides a web version that can be deployed via Docker.",
-    "stargazers_count": 13199,
+    "stargazers_count": 13197,
     "language": "Vue"
   },
   {
@@ -959,7 +950,7 @@
     "name": "Bert-VITS2",
     "full_name": "fishaudio/Bert-VITS2",
     "description": "vits2 backbone with multilingual-bert",
-    "stargazers_count": 8803,
+    "stargazers_count": 8804,
     "language": "Python"
   },
   {
@@ -986,7 +977,7 @@
     "name": "TTS",
     "full_name": "coqui-ai/TTS",
     "description": "🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production",
-    "stargazers_count": 46372,
+    "stargazers_count": 46374,
     "language": "Python"
   },
   {
@@ -1004,7 +995,7 @@
     "name": "tinyfilemanager",
     "full_name": "prasathmani/tinyfilemanager",
     "description": "Single-file PHP file manager, browser and manage your files efficiently and easily with tinyfilemanager",
-    "stargazers_count": 6044,
+    "stargazers_count": 6045,
     "language": "PHP"
   },
   {
@@ -1031,7 +1022,7 @@
     "name": "FlaUI",
     "full_name": "FlaUI/FlaUI",
     "description": "UI automation library for .Net",
-    "stargazers_count": 3257,
+    "stargazers_count": 3259,
     "language": "C#"
   },
   {
@@ -1049,7 +1040,7 @@
     "name": "MobileModels",
     "full_name": "KHwang9883/MobileModels",
     "description": "手机品牌型号汇总 | Mobile Models | This repository is licensed under CC BY-NC-SA 4.0",
-    "stargazers_count": 4376,
+    "stargazers_count": 4375,
     "language": null
   },
   {
@@ -1067,7 +1058,7 @@
     "name": "SmsForwarder",
     "full_name": "pppscn/SmsForwarder",
     "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
-    "stargazers_count": 29867,
+    "stargazers_count": 29893,
     "language": "Kotlin"
   },
   {
@@ -1175,7 +1166,7 @@
     "name": "LiTiaotiao-Custom-Rules",
     "full_name": "wtwang1998/LiTiaotiao-Custom-Rules",
     "description": null,
-    "stargazers_count": 10089,
+    "stargazers_count": 10087,
     "language": null
   },
   {
@@ -1202,7 +1193,7 @@
     "name": "sqlite-gui",
     "full_name": "little-brother/sqlite-gui",
     "description": "Lightweight SQLite editor for Windows",
-    "stargazers_count": 1249,
+    "stargazers_count": 1248,
     "language": "C"
   },
   {
@@ -1220,7 +1211,7 @@
     "name": "obs-multi-rtmp",
     "full_name": "sorayuki/obs-multi-rtmp",
     "description": "OBS複数サイト同時配信プラグイン",
-    "stargazers_count": 5227,
+    "stargazers_count": 5226,
     "language": "C++"
   },
   {
@@ -1238,7 +1229,7 @@
     "name": "Retrieval-based-Voice-Conversion-WebUI",
     "full_name": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
     "description": "Easily train a good VC model with voice data <= 10 mins!",
-    "stargazers_count": 39845,
+    "stargazers_count": 39863,
     "language": "Python"
   },
   {
@@ -1247,7 +1238,7 @@
     "name": "voice-changer",
     "full_name": "w-okada/voice-changer",
     "description": "リアルタイムボイスチェンジャー Realtime Voice Changer",
-    "stargazers_count": 21751,
+    "stargazers_count": 21762,
     "language": "Rust"
   },
   {
@@ -1265,7 +1256,7 @@
     "name": "ExplorerPatcher",
     "full_name": "valinet/ExplorerPatcher",
     "description": "This project aims to enhance the working environment on Windows",
-    "stargazers_count": 34649,
+    "stargazers_count": 34659,
     "language": "C"
   },
   {
@@ -1310,7 +1301,7 @@
     "name": "domain-admin",
     "full_name": "dromara/domain-admin",
     "description": "域名SSL证书监测平台、SSL证书申请自动续签。Domain and SSL Cert monitor System. ",
-    "stargazers_count": 2464,
+    "stargazers_count": 2466,
     "language": "Python"
   },
   {
@@ -1337,7 +1328,7 @@
     "name": "Luckysheet",
     "full_name": "dream-num/Luckysheet",
     "description": "Luckysheet upgraded to Univer",
-    "stargazers_count": 16610,
+    "stargazers_count": 16609,
     "language": "JavaScript"
   },
   {
@@ -1364,7 +1355,7 @@
     "name": "XX-Net",
     "full_name": "XX-net/XX-Net",
     "description": "A proxy tool to bypass GFW.",
-    "stargazers_count": 33525,
+    "stargazers_count": 33529,
     "language": "Python"
   },
   {
@@ -1373,7 +1364,7 @@
     "name": "srs",
     "full_name": "ossrs/srs",
     "description": "SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec support for H.264, H.265, AV1, VP9, AAC, Opus, and G.711.",
-    "stargazers_count": 29548,
+    "stargazers_count": 29547,
     "language": "C++"
   },
   {
@@ -1383,7 +1374,7 @@
     "full_name": "fluid-player/fluid-player",
     "description": "Fluid Player - an open source VAST compliant HTML5 video player",
     "stargazers_count": 962,
-    "language": "JavaScript"
+    "language": "TypeScript"
   },
   {
     "id": 564187005,
@@ -1490,7 +1481,7 @@
     "name": "cloudreve",
     "full_name": "cloudreve/cloudreve",
     "description": "🌩 Self-hosted file management and sharing system, supports multiple storage providers",
-    "stargazers_count": 29124,
+    "stargazers_count": 29129,
     "language": "Go"
   },
   {
@@ -1499,7 +1490,7 @@
     "name": "pose-monitor",
     "full_name": "linyiLYi/pose-monitor",
     "description": "“让爷康康”是一款手机 AI 应用程序，可以监测不良坐姿并进行语音提示",
-    "stargazers_count": 2623,
+    "stargazers_count": 2622,
     "language": "Jupyter Notebook"
   },
   {
@@ -1508,7 +1499,7 @@
     "name": "smiley-sans",
     "full_name": "atelier-anchor/smiley-sans",
     "description": "得意黑 Smiley Sans：一款在人文观感和几何特征中寻找平衡的中文黑体",
-    "stargazers_count": 15032,
+    "stargazers_count": 15038,
     "language": "HTML"
   },
   {
@@ -1544,7 +1535,7 @@
     "name": "IOPaint",
     "full_name": "Sanster/IOPaint",
     "description": "Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures.",
-    "stargazers_count": 23272,
+    "stargazers_count": 23271,
     "language": "Python"
   },
   {
@@ -1553,7 +1544,7 @@
     "name": "upscayl",
     "full_name": "upscayl/upscayl",
     "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
-    "stargazers_count": 55161,
+    "stargazers_count": 55245,
     "language": "TypeScript"
   },
   {
@@ -1562,7 +1553,7 @@
     "name": "Bilibili-Evolved",
     "full_name": "the1812/Bilibili-Evolved",
     "description": "强大的哔哩哔哩增强脚本",
-    "stargazers_count": 31514,
+    "stargazers_count": 31525,
     "language": "TypeScript"
   },
   {
@@ -1598,7 +1589,7 @@
     "name": "Grasscutter",
     "full_name": "Grasscutters/Grasscutter",
     "description": "A server software reimplementation for a certain anime game.",
-    "stargazers_count": 16792,
+    "stargazers_count": 16791,
     "language": "Java"
   },
   {
@@ -1607,7 +1598,7 @@
     "name": "cat-catch",
     "full_name": "xifangczy/cat-catch",
     "description": "猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension",
-    "stargazers_count": 23919,
+    "stargazers_count": 23928,
     "language": "JavaScript"
   },
   {
@@ -1616,7 +1607,7 @@
     "name": "Rocket.Chat",
     "full_name": "RocketChat/Rocket.Chat",
     "description": "Open-source, secure collaboration for defense and government.",
-    "stargazers_count": 46925,
+    "stargazers_count": 46924,
     "language": "TypeScript"
   },
   {
@@ -1625,7 +1616,7 @@
     "name": "pocketbase",
     "full_name": "pocketbase/pocketbase",
     "description": "Open Source realtime backend in 1 file",
-    "stargazers_count": 61644,
+    "stargazers_count": 61656,
     "language": "Go"
   },
   {
@@ -1634,7 +1625,7 @@
     "name": "RevokeMsgPatcher",
     "full_name": "huiyadanli/RevokeMsgPatcher",
     "description": ":trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）",
-    "stargazers_count": 39819,
+    "stargazers_count": 39833,
     "language": "C#"
   },
   {
@@ -1679,7 +1670,7 @@
     "name": "ShaderGlass",
     "full_name": "mausimus/ShaderGlass",
     "description": "Overlay for running GPU shaders on top of Windows desktop and Wine",
-    "stargazers_count": 4466,
+    "stargazers_count": 4468,
     "language": "C++"
   },
   {
@@ -1688,7 +1679,7 @@
     "name": "Magpie",
     "full_name": "Blinue/Magpie",
     "description": "A general-purpose window upscaler for Windows 10/11.",
-    "stargazers_count": 17080,
+    "stargazers_count": 17098,
     "language": "HLSL"
   },
   {
@@ -1715,7 +1706,7 @@
     "name": "paper2gui",
     "full_name": "Baiyuetribe/paper2gui",
     "description": "Convert AI papers to GUI，Make it easy and convenient for everyone to use artificial intelligence technology。让每个人都简单方便的使用前沿人工智能技术",
-    "stargazers_count": 10676,
+    "stargazers_count": 10675,
     "language": "Jupyter Notebook"
   },
   {
@@ -1724,7 +1715,7 @@
     "name": "Waifu2x-Extension-GUI",
     "full_name": "AaronFeng753/Waifu2x-Extension-GUI",
     "description": "Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x,  Real-ESRGAN, Real-CUGAN, RTX Video Super Resolution VSR, SRMD, RealSR, Anime4K, RIFE, IFRNet, CAIN, DAIN,  and ACNet.",
-    "stargazers_count": 17424,
+    "stargazers_count": 17422,
     "language": "C++"
   },
   {
@@ -1733,7 +1724,7 @@
     "name": "Squirrel-RIFE",
     "full_name": "Justin62628/Squirrel-RIFE",
     "description": "效果更好的补帧软件，显存占用更小，是DAIN速度的10-25倍，包含抽帧处理，去除动漫卡顿感",
-    "stargazers_count": 3530,
+    "stargazers_count": 3529,
     "language": "Python"
   },
   {
@@ -1751,7 +1742,7 @@
     "name": "VeryNginx",
     "full_name": "alexazhou/VeryNginx",
     "description": " A very powerful and friendly  nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashboards. ",
-    "stargazers_count": 5965,
+    "stargazers_count": 5964,
     "language": "Lua"
   },
   {
@@ -1796,7 +1787,7 @@
     "name": "dufs",
     "full_name": "sigoden/dufs",
     "description": "A file server that supports static serving, uploading, searching, accessing control, webdav...",
-    "stargazers_count": 11384,
+    "stargazers_count": 11395,
     "language": "Rust"
   },
   {
@@ -1841,7 +1832,7 @@
     "name": "bilibili-API-collect",
     "full_name": "SocialSisterYi/bilibili-API-collect",
     "description": null,
-    "stargazers_count": 20054,
+    "stargazers_count": 20053,
     "language": null
   },
   {
@@ -1850,7 +1841,7 @@
     "name": "downkyi",
     "full_name": "leiurayer/downkyi",
     "description": null,
-    "stargazers_count": 24280,
+    "stargazers_count": 24276,
     "language": null
   },
   {
@@ -1886,7 +1877,7 @@
     "name": "photoprism",
     "full_name": "photoprism/photoprism",
     "description": "AI-Powered Photos App 🌈💎✨",
-    "stargazers_count": 40593,
+    "stargazers_count": 40598,
     "language": "Go"
   },
   {
@@ -1895,7 +1886,7 @@
     "name": "go-mitmproxy",
     "full_name": "lqqyt2423/go-mitmproxy",
     "description": "mitmproxy implemented with golang. 用 Golang 实现的中间人攻击（Man-in-the-middle），解析、监测、篡改 HTTP/HTTPS 流量。",
-    "stargazers_count": 1609,
+    "stargazers_count": 1610,
     "language": "Go"
   },
   {
@@ -1931,7 +1922,7 @@
     "name": "ServerStatus",
     "full_name": "cppla/ServerStatus",
     "description": "云探针、多服务器探针、云监控、多服务器云监控，演示： https://tz.cloudcpp.com/",
-    "stargazers_count": 4684,
+    "stargazers_count": 4683,
     "language": "JavaScript"
   },
   {
@@ -1940,7 +1931,7 @@
     "name": "EarTrumpet",
     "full_name": "File-New-Project/EarTrumpet",
     "description": "EarTrumpet - Volume Control for Windows",
-    "stargazers_count": 11802,
+    "stargazers_count": 11803,
     "language": "C#"
   },
   {
@@ -1976,7 +1967,7 @@
     "name": "NVEnc",
     "full_name": "rigaya/NVEnc",
     "description": "NVENCによる高速エンコードの性能実験",
-    "stargazers_count": 1423,
+    "stargazers_count": 1425,
     "language": "C++"
   },
   {
@@ -1994,7 +1985,7 @@
     "name": "youtube-dl-gui",
     "full_name": "jely2002/youtube-dl-gui",
     "description": "Open Video Downloader - A cross-platform GUI for youtube-dl made in Rust with Tauri and Vue + Typescript.",
-    "stargazers_count": 9966,
+    "stargazers_count": 9971,
     "language": "Rust"
   },
   {
@@ -2003,7 +1994,7 @@
     "name": "Real-ESRGAN",
     "full_name": "xinntao/Real-ESRGAN",
     "description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
-    "stargazers_count": 38471,
+    "stargazers_count": 38499,
     "language": "Python"
   },
   {
@@ -2012,7 +2003,7 @@
     "name": "AI-Lossless-Zoomer",
     "full_name": "X-Lucifer/AI-Lossless-Zoomer",
     "description": "AI超分辨率工具",
-    "stargazers_count": 1688,
+    "stargazers_count": 1687,
     "language": null
   },
   {
@@ -2021,7 +2012,7 @@
     "name": "Malware-Patch",
     "full_name": "the1812/Malware-Patch",
     "description": "通过 UAC 阻止流氓软件的管理员授权. / Prevent UAC authorization of malware.",
-    "stargazers_count": 5670,
+    "stargazers_count": 5669,
     "language": "C#"
   },
   {
@@ -2066,7 +2057,7 @@
     "name": "nginxconfig.io",
     "full_name": "digitalocean/nginxconfig.io",
     "description": "⚙️ NGINX config generator on steroids 💉",
-    "stargazers_count": 28219,
+    "stargazers_count": 28218,
     "language": "JavaScript"
   },
   {
@@ -2111,7 +2102,7 @@
     "name": "iptv",
     "full_name": "iptv-org/iptv",
     "description": "Collection of publicly available IPTV channels from all over the world",
-    "stargazers_count": 147909,
+    "stargazers_count": 147983,
     "language": "TypeScript"
   },
   {
@@ -2129,7 +2120,7 @@
     "name": "ZLMediaKit",
     "full_name": "ZLMediaKit/ZLMediaKit",
     "description": "WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28181/SRT/STUN/TURN server and client framework based on C++11",
-    "stargazers_count": 17874,
+    "stargazers_count": 17876,
     "language": "C++"
   },
   {
@@ -2156,7 +2147,7 @@
     "name": "owncast",
     "full_name": "owncast/owncast",
     "description": "Take control over your live stream video by running it yourself.  Streaming + chat out of the box.",
-    "stargazers_count": 11790,
+    "stargazers_count": 11792,
     "language": "Go"
   },
   {
@@ -2165,7 +2156,7 @@
     "name": "Microsoft-Activation-Scripts",
     "full_name": "massgravel/Microsoft-Activation-Scripts",
     "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
-    "stargazers_count": 204903,
+    "stargazers_count": 205004,
     "language": "Batchfile"
   },
   {
@@ -2183,7 +2174,7 @@
     "name": "passbolt_api",
     "full_name": "passbolt/passbolt_api",
     "description": "Passbolt Community Edition (CE) API. The JSON API for the open source password manager for teams!",
-    "stargazers_count": 6295,
+    "stargazers_count": 6297,
     "language": "PHP"
   },
   {
@@ -2264,7 +2255,7 @@
     "name": "frp",
     "full_name": "fatedier/frp",
     "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
-    "stargazers_count": 111340,
+    "stargazers_count": 111349,
     "language": "Go"
   },
   {
@@ -2273,7 +2264,7 @@
     "name": "free-programming-books-zh_CN",
     "full_name": "justjavac/free-programming-books-zh_CN",
     "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
-    "stargazers_count": 119870,
+    "stargazers_count": 119871,
     "language": null
   }
 ]
